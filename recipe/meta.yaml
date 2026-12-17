@@ -1,5 +1,5 @@
 {% set name = "xsdba" %}
-{% set version = "0.8.0" %}
+{% set version = "0.9.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/xsdba-{{ version }}.tar.gz
-  sha256: 986c08d5c7a3f4d5ce2247e729c96f4859bc9f60673cc8c4578fad5ddb708df7
+  sha256: 55fbbfaba72ff97975ce9cfed29ffe344444083623bfb078d8c19d43e0e64b67
 
 build:
   entry_points:
